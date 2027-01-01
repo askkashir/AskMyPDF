@@ -77,3 +77,8 @@ htmlcov/
 .mypy_cache/
 .dmypy.json
 dmypy.json
+
+# Local documents and development environments
+/docs/
+.venv-*/
+.ruff_cache/

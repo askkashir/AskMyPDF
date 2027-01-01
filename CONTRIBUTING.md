@@ -1,4 +1,4 @@
-# Contributing to LangChain RAG System
+# Contributing to AskMyPDF
 
 Thank you for your interest in contributing to this project! We welcome contributions from everyone.
 
@@ -7,8 +7,8 @@ Thank you for your interest in contributing to this project! We welcome contribu
 1. Fork the repository on GitHub
 2. Clone your fork locally:
    ```bash
-   git clone https://github.com/your-username/LangChain.git
-   cd LangChain
+   git clone https://github.com/your-username/AskMyPDF.git
+   cd AskMyPDF
    ```
 3. Create a virtual environment and install dependencies:
    ```bash
@@ -16,7 +16,8 @@ Thank you for your interest in contributing to this project! We welcome contribu
    source venv/bin/activate  # On Windows: venv\Scripts\activate
    pip install -r requirements.txt
    ```
-4. Copy `.env.example` to `.env` and add your Google API key
+4. Run `python -m unittest discover -s tests -v`. The tests need no API key.
+5. For a manual Gemini check, copy `.env.example` to `.env` and add your key. Use only synthetic or public documents for testing.
 
 ## Development Guidelines
 
