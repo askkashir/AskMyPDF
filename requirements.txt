@@ -5,9 +5,11 @@ langchain-google-genai==0.0.6
 
 # Vector database
 chromadb==0.4.22
+# Chroma 0.4 calls posthog.capture with positional arguments.
+posthog<6
 
 # PDF processing
-pypdf2==3.0.1
+pypdf==7.4.2
 
 # Environment management
 python-dotenv==1.0.0
@@ -16,5 +18,5 @@ python-dotenv==1.0.0
 google-generativeai==0.3.2
 
 # Additional utilities
-numpy==1.24.3
+numpy==1.26.4
 requests==2.31.0

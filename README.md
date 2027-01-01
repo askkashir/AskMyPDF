@@ -13,15 +13,15 @@ A Retrieval-Augmented Generation (RAG) system built with LangChain that allows y
 
 ## Prerequisites
 
-- Python 3.8 or higher
+- Python 3.10–3.12
 - Google API Key for Gemini AI
 
 ## Installation
 
 1. Clone this repository:
 ```bash
-git clone <your-repo-url>
-cd LangChain
+git clone https://github.com/askkashir/AskMyPDF.git
+cd AskMyPDF
 ```
 
 2. Create a virtual environment:
@@ -41,7 +41,7 @@ python -m venv venv
 
 4. Install required dependencies:
 ```bash
-pip install -r requirements.txt
+python -m pip install -r requirements.txt
 ```
 
 5. Set up environment variables:

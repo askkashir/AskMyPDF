@@ -11,7 +11,7 @@ Usage:
 Requirements:
     - Place your PDF file in the 'docs/' folder  
     - Set GOOGLE_API_KEY in your .env file
-    - pip install langchain langchain-google-genai langchain-chroma langchain-community pypdf python-dotenv
+    - python -m pip install -r requirements.txt
 """
 
 import os
@@ -25,7 +25,7 @@ import shutil
 from langchain_community.document_loaders import PyPDFLoader
 from langchain.text_splitter import RecursiveCharacterTextSplitter
 from langchain_google_genai import ChatGoogleGenerativeAI, GoogleGenerativeAIEmbeddings
-from langchain_chroma import Chroma
+from langchain_community.vectorstores import Chroma
 from langchain.schema import Document, HumanMessage
 
 # Environment management
